@@ -1,0 +1,68 @@
+ExceptionType: <class 'RuntimeError'> 
+Traceback (most recent call last):
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2595, in _run_ninja_build
+    subprocess.run(
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ninja', '-v', '-j', '183']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "<pip-setuptools-caller>", line 34, in <module>
+  File "/data/oss_bucket_0/borui/mmcv/codes/setup.py", line 448, in <module>
+    setup(
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/__init__.py", line 117, in setup
+    return distutils.core.setup(**attrs)  # type: ignore[return-value]
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 186, in setup
+    return run_commands(dist)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/core.py", line 202, in run_commands
+    dist.run_commands()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1002, in run_commands
+    self.run_command(cmd)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/dist.py", line 1107, in run_command
+    super().run_command(command)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1021, in run_command
+    cmd_obj.run()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/command/bdist_wheel.py", line 370, in run
+    self.run_command("build")
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/cmd.py", line 357, in run_command
+    self.distribution.run_command(command)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/dist.py", line 1107, in run_command
+    super().run_command(command)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1021, in run_command
+    cmd_obj.run()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/command/build.py", line 135, in run
+    self.run_command(cmd_name)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/cmd.py", line 357, in run_command
+    self.distribution.run_command(command)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/dist.py", line 1107, in run_command
+    super().run_command(command)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/dist.py", line 1021, in run_command
+    cmd_obj.run()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/command/build_ext.py", line 97, in run
+    _build_ext.run(self)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/Cython/Distutils/old_build_ext.py", line 186, in run
+    _build_ext.build_ext.run(self)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py", line 368, in run
+    self.build_extensions()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 1072, in build_extensions
+    build_ext.build_extensions(self)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/Cython/Distutils/old_build_ext.py", line 195, in build_extensions
+    _build_ext.build_ext.build_extensions(self)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py", line 484, in build_extensions
+    self._build_extensions_serial()
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py", line 510, in _build_extensions_serial
+    self.build_extension(ext)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/command/build_ext.py", line 262, in build_extension
+    _build_ext.build_extension(self, ext)
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py", line 565, in build_extension
+    objects = self.compiler.compile(
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 856, in unix_wrap_ninja_compile
+    _write_ninja_file_and_compile_objects(
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2227, in _write_ninja_file_and_compile_objects
+    _run_ninja_build(
+  File "/opt/conda/envs/python3.10.13/lib/python3.10/site-packages/torch/utils/cpp_extension.py", line 2612, in _run_ninja_build
+    raise RuntimeError(message) from e
+RuntimeError: Error compiling objects for extension
